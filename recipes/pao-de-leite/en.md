@@ -32,8 +32,8 @@ Soft, slightly sweet enriched dough that can be made the night before and baked 
 1. Mix flour, yeast and sugar; add the salt. Whisk the eggs with the milk and pour over the dry ingredients.
 2. In a stand mixer **with the dough hook**: 5 min, add the butter gradually, then 8–10 min more, until the dough clears the sides and passes the windowpane test.
 3. Weigh and split into two halves (~450 g each).
-4. **Next-day half:** rest 30 min, shape 6 balls of ~75 g on a parchment-lined tray, cover with oiled cling film, fridge (back shelf, ~4 °C).
-5. **Day-after half** (optional): whole, in an oiled lidded container (room to grow 2–3×), fridge.
+4. **Next-day half:** 1 h of fermentation at room temperature, shape 6 balls of ~75 g on a parchment-lined tray, cover with oiled cling film, fridge (back shelf, ~4 °C).
+5. **Day-after half** (optional): whole, in an oiled lidded container (room to grow 2–3×), **straight into the fridge** with no room-temperature rise.
 
 ### Next day
 6. Morning: take the tray out 60–90 min before baking; rolls should grow ~1.5× and a fingertip dent should spring back slowly. Preheat to 180 °C for the last 30 min.
@@ -47,11 +47,12 @@ Soft, slightly sweet enriched dough that can be made the night before and baked 
 
 | Plan | Yeast | Status |
 |---|---|---|
-| One night in the fridge | 5 g | tested in v2 |
-| ~36 h in the fridge | 3 g | tested in v1 (with the v1 dough) |
+| One night: 1 h at room temperature + fridge | 5 g | tested in v2 ✅ |
+| ~36 h: straight into the fridge | 5 g | tested in v2 ✅ |
+| ~36 h, v1 dough | 3 g | tested in v1 |
 | Same day, no fridge | 5–7 g, warm milk (~35 °C); first rise 60–90 min, second 40–60 min | not tested |
 
-With 5 g over ~36 h the dough may overproof. If you try it, punch it down more often and keep an eye on it.
+What lets the 36-h half use 5 g too is going **straight** into the fridge: the yeast starts working already in the cold.
 
 ## Why
 
@@ -63,6 +64,7 @@ With 5 g over ~36 h the dough may overproof. If you try it, punch it down more o
 
 ### Test 2 — December 2026 (version 2)
 - Changes from v1: milk 240 → **200 ml**, eggs 3 → **2**, yeast 3 → **~5 g**.
+- One dough, split: half with **1 h at room temperature** then fridge (baked next day); half **straight into the fridge** for **~36 h**.
 - Result: **the dough was better** than v1.
 
 ### Test 1 — 2026-11-06 to 08 (version 1)
@@ -76,3 +78,4 @@ With 5 g over ~36 h the dough may overproof. If you try it, punch it down more o
 - 2026-11-06: original recipe revised (grams, instant yeast, 8 g salt, 40 g butter, full method); adapted for 12 h and 36 h cold fermentation with 3 g yeast.
 - 2026-11-08: test 1 approved; added the note that the dough looks slack at first.
 - 2026-12-11: **version 2** — milk 240 → 200 ml, eggs 3 → 2, yeast 3 → 5 g, after test 2.
+- 2026-12-12: logged test 2 schedule (1 h + fridge / 36 h straight into the fridge); 5 g validated for both plans.

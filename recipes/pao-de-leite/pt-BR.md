@@ -32,8 +32,8 @@ Massa macia e levemente doce, que pode ser feita na véspera e assada fresca de 
 1. Misture farinha, fermento e açúcar; junte o sal. Bata os ovos com o leite e despeje sobre os secos.
 2. Na batedeira, **com o gancho** (*Knethaken*): 5 min, junte a manteiga aos poucos e bata mais 8–10 min, até a massa desgrudar das laterais e formar véu ao ser esticada.
 3. Pese e divida em duas metades (~450 g cada).
-4. **Metade do dia seguinte:** 30 min de descanso, 6 bolinhas de ~75 g na assadeira com papel-manteiga, cobertas com filme untado, geladeira (prateleira do fundo, ~4 °C).
-5. **Metade de dois dias depois** (opcional): inteira num pote untado e tampado (espaço para crescer 2–3×), geladeira.
+4. **Metade do dia seguinte:** 1 h de fermentação em temperatura ambiente, 6 bolinhas de ~75 g na assadeira com papel-manteiga, cobertas com filme untado, geladeira (prateleira do fundo, ~4 °C).
+5. **Metade de dois dias depois** (opcional): inteira num pote untado e tampado (espaço para crescer 2–3×), **direto para a geladeira**, sem fermentar antes.
 
 ### Dia seguinte
 6. De manhã: tire a assadeira da geladeira 60–90 min antes; os pães devem crescer ~1,5× e a marca do dedo voltar devagar. Preaqueça a 180 °C na última meia hora.
@@ -47,11 +47,12 @@ Massa macia e levemente doce, que pode ser feita na véspera e assada fresca de 
 
 | Plano | Fermento | Status |
 |---|---|---|
-| Geladeira de uma noite | 5 g | testado na v2 |
-| ~36 h de geladeira | 3 g | testado na v1 (com a massa da v1) |
+| Uma noite: 1 h em temperatura ambiente + geladeira | 5 g | testado na v2 ✅ |
+| ~36 h: direto para a geladeira | 5 g | testado na v2 ✅ |
+| ~36 h, massa da v1 | 3 g | testado na v1 |
 | Mesmo dia, sem geladeira | 5–7 g, leite morno (~35 °C); 1ª fermentação 60–90 min, 2ª 40–60 min | não testado |
 
-Com 5 g por ~36 h, existe risco de a massa passar do ponto. Se fizer, aperte a massa para tirar o gás mais vezes e observe.
+O que permite usar 5 g também na metade de 36 h é ela ir **direto** para a geladeira: o fermento começa a trabalhar já no frio.
 
 ## Por quê
 
@@ -63,6 +64,7 @@ Com 5 g por ~36 h, existe risco de a massa passar do ponto. Se fizer, aperte a m
 
 ### Teste 2 — dezembro/2026 (versão 2)
 - Mudanças em relação à v1: leite 240 → **200 ml**, ovos 3 → **2**, fermento 3 → **~5 g**.
+- Uma massa só, dividida: metade com **1 h de fermentação em temperatura ambiente** e depois geladeira (assada no dia seguinte); metade **direto para a geladeira** por **~36 h**.
 - Resultado: **a massa ficou melhor** que na v1.
 
 ### Teste 1 — 06–08/11/2026 (versão 1)
@@ -76,3 +78,4 @@ Com 5 g por ~36 h, existe risco de a massa passar do ponto. Se fizer, aperte a m
 - 2026-11-06: receita original revisada (gramas, fermento biológico, sal 8 g, manteiga 40 g, preparo completo); adaptada para fermentação fria de 12 h e 36 h com 3 g de fermento.
 - 2026-11-08: teste 1 aprovado; incorporado o aviso sobre a massa parecer mole no início.
 - 2026-12-11: **versão 2** — leite 240 → 200 ml, ovos 3 → 2, fermento 3 → 5 g, depois do teste 2.
+- 2026-12-12: registrado o cronograma do teste 2 (1 h + geladeira / 36 h direto na geladeira); 5 g validado para os dois planos.
