@@ -1,23 +1,40 @@
 ---
-title: "Experiment 2: cheese amount (and a hotter oven) in pão de queijo"
+title: "Experiment 2: cheese amount in pão de queijo (new base: corrected salt and reference-recipe liquids)"
 lang: en
 recipe: ../../recipes/pao-de-queijo/en.md
 previous: ../pao-de-queijo-proporcao-polvilho/en.md
 status: planned
 date: 2026-11-22
+revised: 2027-01-01
 ---
 
 # Experiment 2: cheese amount
 
-**Context:** in [experiment 1](../pao-de-queijo-proporcao-polvilho/en.md) the 75 % sour / 25 % sweet batch was preferred. But no batch rose much, and the bread came out cheesy and not very airy. Since size didn't change with the starch ratio, the limiting factor is something else.
+**Context:** in [experiment 1](../pao-de-queijo-proporcao-polvilho/en.md) the batch with 75 % sour and 25 % sweet starch was preferred, but no batch rose much and the bread came out cheesy and not very airy.
 
 **Question:** does less cheese make the bread taller and airier without losing flavor?
 
 **Variable:** grams of cheese per 100 g starch.
 
-**Constant:** 75 % sour / 25 % sweet, liquids, egg, 30 g balls, same bake.
+## New base (revised 2027-01-01)
 
-**Process change from experiment 1, applied to every batch:** oven at 210 °C for the first 12 min, then 180 °C. Batch Q87 repeats experiment 1's cheese level, so comparing it with experiment 1 shows the effect of the oven. That comparison is only indicative, since it was made on another day.
+Before the test, the dough base was changed. Every batch gets the same base:
+
+1. **Salt corrected:** from 1.25 g to **2 g per 100 g starch**. At 1.25 g the whole dough had only ~0.5 % salt. The reference recipe uses 3.1 g per 100 g. We went halfway because Parmesan also adds salt.
+2. **Liquids, fat and egg** matched to the reference recipe (@marildafajardo, 2025-05-21), scaled to 100 g starch. By comparison, it uses much less liquid than ours (~70–75 g vs ~100 g per 100 g starch).
+3. **Starch kept at 75 % sour / 25 % sweet**, the ratio chosen in experiment 1. The reference uses 37.5 % / 62.5 %.
+4. **Single scald:** since the base is the same in all 3 batches, the dough is made **once** up to the egg step and split before the cheese. This rules out weak scalding from small batches.
+5. **Oven:** 210 °C for the first 12 min, then 180 °C.
+
+| Per 100 g starch | Old base | **New base** | Reference recipe |
+|---|---|---|---|
+| Sour / sweet starch | 75 / 25 g | **75 / 25 g** | 37.5 / 62.5 g |
+| Milk in the scald | 50 g + 25 g water | **44 g** | 44 g |
+| Oil | 25 g | **12.5 g** | 12.6 g (13.75 ml) |
+| Butter | — | **4 g** | 3.75 g |
+| Salt | 1.25 g | **2 g** | 3.1 g |
+| Egg | 37.5 g | **25 g** | 25 g |
+| Milk to adjust the dough | — | **10 g, fixed** | 6–12.5 g |
 
 ## Batches
 
@@ -25,35 +42,37 @@ date: 2026-11-22
 |---|---|
 | Q50 | 50 g |
 | Q70 | 70 g |
-| Q87 (control) | 87.5 g |
+| Q87 | 87.5 g (same as experiment 1) |
 
-## Amounts
+## Amounts (3 batches, one dough)
 
-| Ingredient | Per batch | Total (3 batches) |
-|---|---|---|
-| Sour starch | 75 g | 225 g |
-| Sweet starch | 25 g | 75 g |
-| Salted liquid | 75 g | 225 g (150 ml milk + 75 ml water + 3.75 g salt) |
-| Oil | 25 g | 75 g |
-| Beaten egg | 37.5 g | 112.5 g (beat 3 eggs and weigh) |
-| Cheese (Gouda + Parmesan, pre-mixed) | 50 / 70 / 87.5 g | 207.5 g (~150 g Gouda + 60 g Parmesan) |
-
-Salt is held constant to isolate the cheese. Since Parmesan also adds salt, the low-cheese batches may taste less salty. Note it.
+| Ingredient | Total |
+|---|---|
+| Sour starch | 225 g |
+| Sweet starch (or Tapiokastärke) | 75 g |
+| Milk (scald) | 132 g |
+| Oil | 37.5 g |
+| Butter | 12 g |
+| Salt | 6 g |
+| Beaten egg | 75 g (beat 2 eggs and weigh) |
+| Milk (adjust) | 30 g |
+| Cheese (Gouda + Parmesan, pre-mixed) | 207.5 g: 50 g + 70 g + 87.5 g (~150 g Gouda + 60 g Parmesan) |
 
 ## Protocol
 
-1. **Mise en place:** weigh each batch's starch into a labelled bowl. Beat the eggs together. Grate and mix the cheeses.
-2. **Scald one batch at a time:** in a small pot heat 75 g salted liquid + 25 g oil to a **rolling boil** (big bubbles) and pour it **immediately**. Mix until no dry starch is left.
+1. **Mise en place:** weigh both starches together into one bowl. Beat the eggs and weigh 75 g. Grate and mix the cheeses, and portion 50 g, 70 g and 87.5 g into three labelled containers.
+2. **Scald:** heat milk, oil, butter and salt to a **rolling boil** (big bubbles) and pour it **immediately** over all the starch. Mix until no dry starch is left. It will look crumbly, since there's little liquid.
 3. Let it cool to warm (~15 min).
-4. **Egg:** 37.5 g per batch. **Beat vigorously for 3–5 min** (spoon or mixer) until smooth and stretchy.
-5. **Cheese:** the batch's amount.
-6. **30 g balls, weighed.** Bake 4 per batch, spread across the tray. Take a photo to record the positions.
-7. **Oven preheated to 210 °C** for at least 15 min. Bake 12 min **without opening**, then lower to 180 °C until golden (+10–15 min).
-8. Evaluate warm, ~10 min out of the oven.
+4. **Egg and milk:** add the 75 g egg and 30 g milk and **beat vigorously for 3–5 min** until smooth. Note the consistency.
+5. **Split:** weigh the dough and divide it into **3 equal parts**.
+6. **Cheese:** mix each part with its batch's amount.
+7. **30 g balls, weighed.** Bake 4 per batch, spread across the tray. Take a photo to record the positions. Freeze the rest raw.
+8. **Oven preheated to 210 °C** for at least 15 min. Bake 12 min **without opening**, then lower to 180 °C until golden (+10–15 min).
+9. Evaluate warm, ~10 min out of the oven.
 
 ## Measurements
 
-With a ruler this time: the expected difference may be too small to judge by eye.
+With a ruler: the expected difference may be too small to judge by eye.
 
 - **Height and diameter** of each of the 4 balls. Record the mean.
 - **Crumb:** airy/hollow 1–5, chewy 1–5.
@@ -68,12 +87,13 @@ With a ruler this time: the expected difference may be too small to judge by eye
 | Q70 | | | | | | | |
 | Q87 | | | | | | | |
 
-**Expectation:** less cheese → taller and airier, less cheese flavor. The likely sweet spot is Q70.
+**Dough consistency before the cheese:** _(note)_
 
-## If nothing changes
+## Limitations of this design
 
-If all three batches rise little and look alike, cheese isn't the limit. The next suspects are the **sour starch** (try another brand, ideally sun-dried) and the **scalding** (make one larger batch so the liquid doesn't cool).
+- The new base changes several things at once compared with experiment 1 (liquid, fat, egg, salt and oven). Comparisons **between batches** in this experiment remain valid, because only the cheese varies. But if Q87 turns out better than the experiment-1 bread, we can't tell which change caused it.
+- With less liquid the dough should be firmer. If it's dry enough to crack when rolled, note it. That applies to all three batches.
 
 ## Conclusion
 
-- _(fill in)_ → update cheese and oven in `recipes/pao-de-queijo/`.
+- _(fill in)_ → update the base and cheese in `recipes/pao-de-queijo/`.
